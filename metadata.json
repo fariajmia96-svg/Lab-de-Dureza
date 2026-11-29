@@ -1,0 +1,6 @@
+{
+  "name": "Laboratorio Virtual: Ensayo de Dureza Vickers",
+  "description": "Simulador interactivo paso a paso del ensayo de dureza Vickers con durómetro animado, microscopio óptico con micrómetros arrastrables, cálculo normalizado y retos de práctica.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
